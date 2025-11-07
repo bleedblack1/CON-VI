@@ -3,7 +3,7 @@ import cohere
 
 app = Flask(__name__)
 
-cohere_client = cohere.Client('pd86jZcQcaP4uRixWIzftLJ6eUqSqizHDqN2vHE5')
+cohere_client = cohere.Client('[REDACTED_BY_KEYGUARDIAN]')
 
 @app.route('/')
 def home():
